@@ -1,0 +1,25 @@
+{
+  "icons": {
+    "default_scheme": "light",
+    "theme_items": [
+      {
+        "timestamp": "20261203103217",
+        "cms-guid": "83C9A7087B1A45BF9E4BF2881460C92D",
+        "cms-id": "102152",
+        "theme": "dark",
+        "display_name": "Dark Mode",
+        "id": "icons_dark",
+        "resource": "https://www.vodafone.de/app/draft/icons_dark.json"
+      },
+      {
+        "timestamp": "20261203103217",
+        "cms-guid": "70E0046C89B84AB1B8AC2CBEB94A3834",
+        "cms-id": "102151",
+        "theme": "light",
+        "display_name": "Light Mode",
+        "id": "icons_light",
+        "resource": "https://rparkermva.github.io/mva-qa-custom-cms/icons_light.json"
+      }
+    ]
+  }
+}

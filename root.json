@@ -1,0 +1,125 @@
+{
+  "cms_scheme_version": 1,
+  "maintenance": {
+    "enabled": true,
+    "title": {
+      "de": "Wir verbessern gerade die MeinVodafone-App für Dich",
+      "en": ""
+    },
+    "description": {
+      "de": "Du kannst hier bald wieder alle Funktionen nutzen.",
+      "en": ""
+    },
+    "close_button_label": {
+      "en": "",
+      "de": "Schließen"
+    },
+    "start": 20260221190000,
+    "end": 20260222150000,
+    "blocking": false
+  },
+  "app_update": {
+    "title": {
+      "de": "Deine MeinVodafone-App ist nicht mehr aktuell",
+      "en": ""
+    },
+    "description": {
+      "de": "Lad jetzt die neue Version herunter. Und nutz dann alle Funktionen.",
+      "en": ""
+    },
+    "close_button_label": {
+      "de": "Schließen",
+      "en": ""
+    },
+    "update_button_label": {
+      "de": "Jetzt Update herunterladen",
+      "en": ""
+    },
+    "min_supported_version": "15.8.1",
+    "recommended_version": "15.8.1"
+  },
+  "app_package": {
+    "items": [
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "580DE9C956CC4CB29D1FC00848A3C75E",
+        "cms-id": "120897",
+        "feature_name": "fallback",
+        "id": "fallback",
+        "resource": "https://www.vodafone.de/app/draft/fallback.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "45A115A729EA4F7A99B7E957412EA730",
+        "cms-id": "104470",
+        "id": "internationalisation",
+        "resource": "https://www.vodafone.de/app/draft/internationalisation.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "A4D242F223474CAC8CF0CB044DF8A3F2",
+        "cms-id": "104472",
+        "id": "icons",
+        "resource": "https://rparkermva.github.io/mva-qa-custom-cms/icons.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "A9C95C6A6B11471FB3FB40B1E6F73415",
+        "cms-id": "104476",
+        "id": "images",
+        "resource": "https://www.vodafone.de/app/draft/images.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "2292ECB3AE5047DD8BF80248B17AD789",
+        "cms-id": "104473",
+        "id": "services",
+        "resource": "https://www.vodafone.de/app/draft/services.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "7FF5B0426C0042B4A091743129D741ED",
+        "cms-id": "104475",
+        "id": "remote_applications",
+        "resource": "https://www.vodafone.de/app/draft/remote_applications.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "0E47CF8DFAAB41448D2AE5B6C837F4C3",
+        "cms-id": "104474",
+        "id": "screens",
+        "resource": "https://www.vodafone.de/app/draft/screens.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "D6E4163EC7334A6BBBBEC8AD8B12A17B",
+        "cms-id": "104471",
+        "id": "placements",
+        "resource": "https://www.vodafone.de/app/draft/placements.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "CC76B91BE31D4F8BBDB187CBFCC8FC36",
+        "cms-id": "104468",
+        "id": "permissions",
+        "resource": "https://www.vodafone.de/app/draft/permissions.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "F3EE19F25F36467ABD13B51956137938",
+        "cms-id": "104469",
+        "feature_name": "privacy",
+        "id": "privacy",
+        "resource": "https://www.vodafone.de/app/draft/privacy.json"
+      },
+      {
+        "timestamp": "20261130141901",
+        "cms-guid": "9621B13221F8414D836C1F7115F6B82D",
+        "cms-id": "104467",
+        "feature_name": "webview",
+        "id": "webview",
+        "resource": "https://www.vodafone.de/app/draft/webview.json"
+      }
+    ]
+  }
+}
